@@ -5,7 +5,7 @@
 
 ## Skills
 - **Languages:** Python, MATLAB, R, Dart (Flutter), JavaScript
-- **AI / Data:** LLM / OCR, LightGBM, 数値計算・動学マクロモデル, 計量経済学
+- **AI / Data:** LLM / OCR, 数値計算・動学マクロモデル, 計量経済学
 - **Tools / Infra:** Git / GitHub, Ubuntu, SQLite (Drift), Supabase (RLS / pgTAP), Firebase, Claude Code / Codex
 
 ## Projects
